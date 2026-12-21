@@ -81,7 +81,7 @@ Start here
    * - :doc:`api/public`
      - Are writing tests and need the exact signatures. Assumes you know the package format.
 
-For installation, the `README <https://github.com/isl-org/kernelfoundry#installation>`_ is the
+For installation, the `README <https://github.com/intel/kernelfoundry#installation>`_ is the
 single source of truth.
 
 .. toctree::

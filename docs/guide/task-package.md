@@ -10,7 +10,7 @@ at, and this page is what it builds; see
 by hand, or checking what an agent produced.
 
 If you are writing one yourself, start from
-[`tasks/example_custom/`](https://github.com/isl-org/kernelfoundry/tree/main/tasks/example_custom)
+[`tasks/example_custom/`](https://github.com/intel/kernelfoundry/tree/main/tasks/example_custom)
 in the repository and adapt it. That is faster and less error-prone than starting from scratch.
 
 ```{image} ../assets/task-package-light.svg

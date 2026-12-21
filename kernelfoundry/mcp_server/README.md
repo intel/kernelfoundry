@@ -24,13 +24,13 @@ This is the reference for setting the server up. See also:
    * Install directly with pip from your package source or repository:
 
      ```bash
-     python -m pip install --verbose 'kernelfoundry[mcp] @ git+https://github.com/isl-org/kernelfoundry.git'
+     python -m pip install --verbose 'kernelfoundry[mcp] @ git+https://github.com/intel/kernelfoundry.git'
      ```
    * Build and install from source:
      1. Clone the repository.
 
         ```bash
-        git clone git@github.com:isl-org/kernelfoundry.git
+        git clone git@github.com:intel/kernelfoundry.git
         ```
 
      2. Install this repo as a package. From the root of the repo run:

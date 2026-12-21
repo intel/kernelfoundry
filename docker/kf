@@ -44,7 +44,7 @@ set -euo pipefail
 
 IMAGE="${KF_IMAGE:-kernelfoundry:local}"
 REMOTE_IMAGE="${KF_REMOTE_IMAGE:-ghcr.io/isl-org/kernelfoundry:latest}"
-SOURCE="${KF_SOURCE:-https://github.com/isl-org/kernelfoundry.git#main}"
+SOURCE="${KF_SOURCE:-https://github.com/intel/kernelfoundry.git#main}"
 CA_BUNDLE="${KF_CA_BUNDLE-/etc/ssl/certs/ca-certificates.crt}"
 GUI_PORT="${KF_GUI_PORT:-8885}"
 SHM_SIZE="${KF_SHM_SIZE:-1g}"

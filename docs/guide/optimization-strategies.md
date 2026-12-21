@@ -81,7 +81,7 @@ inference:
   weights: [1, 1]
 ```
 
-See [`kernelfoundry/configs/inference/server.yaml`](https://github.com/isl-org/kernelfoundry/blob/main/kernelfoundry/configs/inference/server.yaml)
+See [`kernelfoundry/configs/inference/server.yaml`](https://github.com/intel/kernelfoundry/blob/main/kernelfoundry/configs/inference/server.yaml)
 for the full schema, and [Config parameters](config-parameters.md) for the fields.
 
 ## Let the model write templated kernels

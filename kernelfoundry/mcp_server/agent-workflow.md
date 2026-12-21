@@ -54,7 +54,7 @@ fill in.
 | `LOCAL_ENVIRONMENT` (optional): shell init (oneAPI `setvars.sh`, venv activation) | Discover; ask only if blocking |
 | `LOCAL_FULL_BUILD`, `LOCAL_FULL_TEST` (optional): to validate reintegration | Discover; ask only if blocking |
 | `OUTPUT_PATH`: the single task directory | Default sensibly |
-| `GPU_ARCH`: target architecture | Discover the target GPU; ask if unknown. Use the [supported GPU targets](https://isl-org.github.io/kernelfoundry/docs/guide/config-parameters.html#supported-gpu-targets). |
+| `GPU_ARCH`: target architecture | Discover the target GPU; ask if unknown. Use the [supported GPU targets](https://intel.github.io/kernelfoundry/docs/guide/config-parameters.html#supported-gpu-targets). |
 
 When the user has no existing kernel to start from (e.g. writing one from scratch), invent a
 reasonable reference yourself — e.g. the equivalent `torch` op — rather than skipping it.
@@ -79,7 +79,7 @@ recommended: it leaves no correctness baseline and no speedup figure to measure 
 5. **Multi-variant strategy.** Consider a small portfolio of variants (2–4) with runtime
    dispatch selecting per input pattern. Report the complexity cost against the gain, and do not
    add dispatch that does not pay for itself.
-6. **Config and pass gate.** Read the public [config reference](https://isl-org.github.io/kernelfoundry/docs/guide/config-parameters.html)
+6. **Config and pass gate.** Read the public [config reference](https://intel.github.io/kernelfoundry/docs/guide/config-parameters.html)
    before writing `config.yaml`. Use it for accepted keys, required values, defaults and search settings. Do **not**
    invent config keys: a task `config.yaml` may only set keys that exist in
    `configs/run.yaml`, and anything else fails the run with
@@ -142,21 +142,21 @@ A KernelFoundry task package contains:
 Because block markers live in `.py` or `.cpp` files, they must be inside comments.
 
 Copy the closest starting point for the target language from
-[`tasks/templates/`](https://github.com/isl-org/kernelfoundry/tree/main/tasks/templates/) — e.g.
+[`tasks/templates/`](https://github.com/intel/kernelfoundry/tree/main/tasks/templates/) — e.g.
 `cm_gemm` for CM, `ocl_gemm` for OCL, `vulkan_vector_add` for Vulkan — matching algorithmic
 structure and test style over exact operation. If the templates are unavailable or no closer
 match exists, use the basic SYCL template at
-[`tasks/example_custom/`](https://github.com/isl-org/kernelfoundry/tree/main/tasks/example_custom/)
+[`tasks/example_custom/`](https://github.com/intel/kernelfoundry/tree/main/tasks/example_custom/)
 (also a reasonable default for CUDA or Triton). Then follow the guide for the details this
 page summarizes:
 
 | For | Read |
 |---|---|
-| The full package specification | [Task package guide](https://isl-org.github.io/kernelfoundry/docs/guide/task-package.html) |
-| Correctness and benchmark tests | [Writing tests](https://isl-org.github.io/kernelfoundry/docs/guide/writing-tests.html) |
-| Every config key, and which are required | [Public config reference](https://isl-org.github.io/kernelfoundry/docs/guide/config-parameters.html) |
-| Optimization techniques worth trying | [Optimization strategies](https://isl-org.github.io/kernelfoundry/docs/guide/optimization-strategies.html) |
-| Reading a finished run | [Understanding results](https://isl-org.github.io/kernelfoundry/docs/guide/understanding-results.html) |
+| The full package specification | [Task package guide](https://intel.github.io/kernelfoundry/docs/guide/task-package.html) |
+| Correctness and benchmark tests | [Writing tests](https://intel.github.io/kernelfoundry/docs/guide/writing-tests.html) |
+| Every config key, and which are required | [Public config reference](https://intel.github.io/kernelfoundry/docs/guide/config-parameters.html) |
+| Optimization techniques worth trying | [Optimization strategies](https://intel.github.io/kernelfoundry/docs/guide/optimization-strategies.html) |
+| Reading a finished run | [Understanding results](https://intel.github.io/kernelfoundry/docs/guide/understanding-results.html) |
 
 Limit your changes to the kernel, the reference and `task.py`; put any additional code in
 auxiliary files inside the package.

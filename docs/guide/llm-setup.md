@@ -52,7 +52,7 @@ python -m kernelfoundry.algorithm run task=tasks/example_custom task_origin=cust
 
 `timeout`, `max_retry` and `claude_exe` have no generic field, since their sensible defaults
 differ per provider — set those by copying the full config in
-[`configs/inference/claude_cli.yaml`](https://github.com/isl-org/kernelfoundry/blob/main/kernelfoundry/configs/inference/claude_cli.yaml)
+[`configs/inference/claude_cli.yaml`](https://github.com/intel/kernelfoundry/blob/main/kernelfoundry/configs/inference/claude_cli.yaml)
 under `inference:` in a task's `config.yaml`.
 
 ### Differences from the API path

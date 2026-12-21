@@ -9,7 +9,7 @@ sections (inference, prompt, evolutionary database) are reference for tuning.
 KernelFoundry uses [Hydra](https://hydra.cc/) for hierarchical configuration, so parameters are
 grouped into topical sections. Anything you set in a task's `config.yaml` is merged over the
 defaults in
-[`kernelfoundry/configs/run.yaml`](https://github.com/isl-org/kernelfoundry/blob/main/kernelfoundry/configs/run.yaml),
+[`kernelfoundry/configs/run.yaml`](https://github.com/intel/kernelfoundry/blob/main/kernelfoundry/configs/run.yaml),
 which is the authoritative list.
 
 :::{important}
@@ -182,11 +182,11 @@ inference:
 ```
 
 See
-[`kernelfoundry/configs/inference/server.yaml`](https://github.com/isl-org/kernelfoundry/blob/main/kernelfoundry/configs/inference/server.yaml)
+[`kernelfoundry/configs/inference/server.yaml`](https://github.com/intel/kernelfoundry/blob/main/kernelfoundry/configs/inference/server.yaml)
 for the full schema. Any model your provider offers works; `model` is passed straight through,
 so there is no list to keep in step with provider catalogues. The `DEFAULT_MODELS` table at the
 top of
-[`inference_server.py`](https://github.com/isl-org/kernelfoundry/blob/main/kernelfoundry/algorithm/inference_server.py)
+[`inference_server.py`](https://github.com/intel/kernelfoundry/blob/main/kernelfoundry/algorithm/inference_server.py)
 is only the fallback consulted when `model` is left as `default`; it is not a validation list.
 
 Power users can still bypass all of this with an explicit `_target_` (a raw
@@ -229,7 +229,7 @@ database:
 | `exploration_ratio` | float | Exploration versus exploitation balance. | `0.2` |
 
 Defaults for every field are in
-[`kernelfoundry/configs/database/evolve_db_optimization_aware.yaml`](https://github.com/isl-org/kernelfoundry/blob/main/kernelfoundry/configs/database/evolve_db_optimization_aware.yaml).
+[`kernelfoundry/configs/database/evolve_db_optimization_aware.yaml`](https://github.com/intel/kernelfoundry/blob/main/kernelfoundry/configs/database/evolve_db_optimization_aware.yaml).
 
 For the strategies these parameters serve, see
 [Optimization strategies](optimization-strategies.md).

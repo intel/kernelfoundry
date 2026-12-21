@@ -14,7 +14,7 @@
 #
 # Or without any checkout at all, letting Docker fetch the repository itself:
 #   docker build -f docker/Dockerfile -t kernelfoundry:local \
-#       https://github.com/isl-org/kernelfoundry.git#main
+#       https://github.com/intel/kernelfoundry.git#main
 #
 #   Behind a proxy, add:
 #     --build-arg HTTP_PROXY=$http_proxy --build-arg HTTPS_PROXY=$https_proxy

@@ -1,13 +1,13 @@
 # KernelFoundry
 <img src="./assets/kernelfoundry.png" alt="KernelFoundry Logo" width="200" align="right">
 
-[![Website](https://img.shields.io/badge/Website-KernelFoundry-0A7E8C?style=flat-square)](https://isl-org.github.io/kernelfoundry/)
+[![Website](https://img.shields.io/badge/Website-KernelFoundry-0A7E8C?style=flat-square)](https://intel.github.io/kernelfoundry/)
 [![Paper](https://img.shields.io/badge/Paper-arXiv%3A2603.12440-B31B1B?style=flat-square)](https://arxiv.org/abs/2603.12440)
-[![Docs](https://img.shields.io/badge/Docs-Documentation-1F6FEB?style=flat-square)](https://isl-org.github.io/kernelfoundry/docs/index.html)
-[![Lint](https://github.com/isl-org/kernelfoundry/actions/workflows/black.yml/badge.svg)](https://github.com/isl-org/kernelfoundry/actions/workflows/black.yml)
+[![Docs](https://img.shields.io/badge/Docs-Documentation-1F6FEB?style=flat-square)](https://intel.github.io/kernelfoundry/docs/index.html)
+[![Lint](https://github.com/intel/kernelfoundry/actions/workflows/black.yml/badge.svg)](https://github.com/intel/kernelfoundry/actions/workflows/black.yml)
 [![PyPI](https://img.shields.io/pypi/v/kernelfoundry)](https://pypi.org/project/kernelfoundry/)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](https://pypi.org/project/kernelfoundry/)
-[![License](https://img.shields.io/badge/license-Apache--2.0-green)](https://github.com/isl-org/kernelfoundry/blob/main/LICENSE)
+[![License](https://img.shields.io/badge/license-Apache--2.0-green)](https://github.com/intel/kernelfoundry/blob/main/LICENSE)
 
 KernelFoundry is a toolkit for hardware-aware GPU kernel optimization, targeting SYCL, OpenCL and CUDA with a focus on Intel GPUs.
 
@@ -33,7 +33,7 @@ From there, KernelFoundry generates, compiles, benchmarks and profiles candidate
 - **Task**: one kernel you want to speed up, defined by a reference implementation plus tests.
 - **Job**: one run of the optimization on a task. A task can have many jobs.
 - **Task package**: the folder KernelFoundry evaluates: kernel file, reference, tests, and
-  `config.yaml`. The agent builds it for you, or you write it yourself. See [Anatomy of a task package](https://isl-org.github.io/kernelfoundry/docs/guide/task-package.html) for the full specification.
+  `config.yaml`. The agent builds it for you, or you write it yourself. See [Anatomy of a task package](https://intel.github.io/kernelfoundry/docs/guide/task-package.html) for the full specification.
 - **EVOLVE block**: the part of the kernel code that is modified in the optimization loop, marked
   `[EVOLVE_START]` / `[EVOLVE_END]`. Everything outside it (e.g. tests) is left untouched at that point.
 
@@ -185,11 +185,11 @@ Cline read.
 
 Add `--non-interactive` (with `--server-url`, `--user` and `--token` as needed) to skip the
 prompts, so an agent or a setup script can run it. Per-client setup is in the
-[MCP server reference](https://github.com/isl-org/kernelfoundry/blob/main/kernelfoundry/mcp_server/README.md#register-the-server-with-your-agent).
+[MCP server reference](https://github.com/intel/kernelfoundry/blob/main/kernelfoundry/mcp_server/README.md#register-the-server-with-your-agent).
 
 ### Using KernelFoundry via the MCP server
 
-Point the agent to [`agent-workflow.md`](https://github.com/isl-org/kernelfoundry/blob/main/kernelfoundry/mcp_server/agent-workflow.md) to instruct it how to use KernelFoundry. For Claude Code or Copilot CLI, `python -m kernelfoundry.mcp_server install_agent --client claude` (or `--client copilot`) installs it as a custom agent those clients discover on their own — see the [MCP server reference](https://github.com/isl-org/kernelfoundry/blob/main/kernelfoundry/mcp_server/README.md#register-the-server-with-your-agent).
+Point the agent to [`agent-workflow.md`](https://github.com/intel/kernelfoundry/blob/main/kernelfoundry/mcp_server/agent-workflow.md) to instruct it how to use KernelFoundry. For Claude Code or Copilot CLI, `python -m kernelfoundry.mcp_server install_agent --client claude` (or `--client copilot`) installs it as a custom agent those clients discover on their own — see the [MCP server reference](https://github.com/intel/kernelfoundry/blob/main/kernelfoundry/mcp_server/README.md#register-the-server-with-your-agent).
 
 A typical prompt is the following (fill in dependent on your use case):
 ```
@@ -202,7 +202,7 @@ Optimize <function> in <file path or upstream URL> for GPU with KernelFoundry (s
 ```
 
 The agent creates the task package (i.e. code for testing the kernel in isolation), validates it, runs the optimization loop and reports the speedup. Full walkthrough:
-[Optimize a kernel with a coding agent](https://isl-org.github.io/kernelfoundry/docs/guide/agentic-workflow.html).
+[Optimize a kernel with a coding agent](https://intel.github.io/kernelfoundry/docs/guide/agentic-workflow.html).
 
 <details>
 <summary><h4 style="display:inline">Details on MCP server setup and how it works (click to expand) </h4></summary>
@@ -227,11 +227,11 @@ your agent in the *Generate* box.
 5) Optional: submit to the `submit_task` tool to make use of the evolutionary algorithm (this tool can take up to a few hours dependent on the number of iterations)
 
 Further references:
-- **[Optimize a kernel with a coding agent](https://isl-org.github.io/kernelfoundry/docs/guide/agentic-workflow.html)**,
+- **[Optimize a kernel with a coding agent](https://intel.github.io/kernelfoundry/docs/guide/agentic-workflow.html)**,
   the full walkthrough with a worked example and how to integrate the result.
-- **[MCP server reference](https://github.com/isl-org/kernelfoundry/blob/main/kernelfoundry/mcp_server/README.md)**
+- **[MCP server reference](https://github.com/intel/kernelfoundry/blob/main/kernelfoundry/mcp_server/README.md)**
   for client setup.
-- **[`agent-workflow.md`](https://github.com/isl-org/kernelfoundry/blob/main/kernelfoundry/mcp_server/agent-workflow.md)**, the workflow
+- **[`agent-workflow.md`](https://github.com/intel/kernelfoundry/blob/main/kernelfoundry/mcp_server/agent-workflow.md)**, the workflow
   contract the agent need to follow for creating the kernelfoundry task package and optimizing the kernel.
 </details>
 
@@ -260,7 +260,7 @@ Options: [all], [algo] (to execute the algorithm from CLI), [mcp] (only mcp serv
 Or **install from source**:
 ```
 # Install all dependencies from clone
-git clone https://github.com/isl-org/kernelfoundry.git
+git clone https://github.com/intel/kernelfoundry.git
 cd kernelfoundry
 uv pip install -e .[all]
 ```
@@ -291,7 +291,7 @@ export OPENAI_API_KEY=...      # server_type: openai
 export ANTHROPIC_API_KEY=...   # server_type: anthropic
 ```
 
-Choose the model and provider in [`kernelfoundry/configs/inference/server.yaml`](https://github.com/isl-org/kernelfoundry/blob/main/kernelfoundry/configs/inference/server.yaml). Any model your provider offers works; `model_name` is passed straight through. 
+Choose the model and provider in [`kernelfoundry/configs/inference/server.yaml`](https://github.com/intel/kernelfoundry/blob/main/kernelfoundry/configs/inference/server.yaml). Any model your provider offers works; `model_name` is passed straight through. 
 
 ### Run the optimization algorithm
 
@@ -322,7 +322,7 @@ Common parameters are:
 | `max_iters` | Optimization iterations (default 3) |
 | `branches_per_iteration` | Candidates generated per iteration (default 2) |
 
-See [Config Parameters](https://isl-org.github.io/kernelfoundry/docs/guide/config-parameters.html) for a full list.
+See [Config Parameters](https://intel.github.io/kernelfoundry/docs/guide/config-parameters.html) for a full list.
 
 ### Target hardware
 
@@ -331,7 +331,7 @@ See [Config Parameters](https://isl-org.github.io/kernelfoundry/docs/guide/confi
 | Languages | SYCL, OpenCL | CUDA |
 | Default profiler | unitrace for SYCL, VTune for OpenCL | ncu (ships with the CUDA toolkit) |
 
-See [Supported GPU targets](https://isl-org.github.io/kernelfoundry/docs/guide/config-parameters.html#supported-gpu-targets)
+See [Supported GPU targets](https://intel.github.io/kernelfoundry/docs/guide/config-parameters.html#supported-gpu-targets)
 for `gpu_arch` values and aliases.
 
 `gpu_arch` and `language` must agree: a CUDA architecture requires `language: CUDA`. Both accept
@@ -381,20 +381,20 @@ It serves `http://localhost:8885` and shows:
 ## Documentation
 
 Full documentation, including the user guide and API reference, is at
-**[isl-org.github.io/kernelfoundry/docs](https://isl-org.github.io/kernelfoundry/docs/index.html)**.
+**[intel.github.io/kernelfoundry/docs](https://intel.github.io/kernelfoundry/docs/index.html)**.
 
 This README covers deciding, installing and getting a first run. The guide covers everything
 after that:
 
 | Guide | What it answers |
 |---|---|
-| [Quickstart](https://isl-org.github.io/kernelfoundry/docs/guide/quickstart.html) | Run the shipped example end to end, no LLM API key needed |
-| [Anatomy of a task package](https://isl-org.github.io/kernelfoundry/docs/guide/task-package.html) | What goes in the folder you submit |
-| [Writing tests](https://isl-org.github.io/kernelfoundry/docs/guide/writing-tests.html) | Correctness tests and the benchmark that speedup is measured from |
-| [Config parameters](https://isl-org.github.io/kernelfoundry/docs/guide/config-parameters.html) | Every parameter worth setting, with defaults |
-| [Understanding results](https://isl-org.github.io/kernelfoundry/docs/guide/understanding-results.html) | Reading a finished run and diagnosing what went wrong |
-| [Optimization strategies](https://isl-org.github.io/kernelfoundry/docs/guide/optimization-strategies.html) | Levers to pull when a run plateaus |
-| [Public API](https://isl-org.github.io/kernelfoundry/docs/api/public.html) | The classes, helpers and fixtures a task author uses |
+| [Quickstart](https://intel.github.io/kernelfoundry/docs/guide/quickstart.html) | Run the shipped example end to end, no LLM API key needed |
+| [Anatomy of a task package](https://intel.github.io/kernelfoundry/docs/guide/task-package.html) | What goes in the folder you submit |
+| [Writing tests](https://intel.github.io/kernelfoundry/docs/guide/writing-tests.html) | Correctness tests and the benchmark that speedup is measured from |
+| [Config parameters](https://intel.github.io/kernelfoundry/docs/guide/config-parameters.html) | Every parameter worth setting, with defaults |
+| [Understanding results](https://intel.github.io/kernelfoundry/docs/guide/understanding-results.html) | Reading a finished run and diagnosing what went wrong |
+| [Optimization strategies](https://intel.github.io/kernelfoundry/docs/guide/optimization-strategies.html) | Levers to pull when a run plateaus |
+| [Public API](https://intel.github.io/kernelfoundry/docs/api/public.html) | The classes, helpers and fixtures a task author uses |
 
 To build the docs locally:
 
@@ -407,13 +407,13 @@ make html          # output in docs/_build/html/
 ## Contributing
 
 Bug reports and pull requests are welcome via
-[GitHub issues](https://github.com/isl-org/kernelfoundry/issues). Code is formatted with
+[GitHub issues](https://github.com/intel/kernelfoundry/issues). Code is formatted with
 [black](https://github.com/psf/black) (line length 120) and checked in CI.
 
 ## License
 
 Apache License 2.0. See
-[LICENSE](https://github.com/isl-org/kernelfoundry/blob/main/LICENSE).
+[LICENSE](https://github.com/intel/kernelfoundry/blob/main/LICENSE).
 
 ## Citation
 
