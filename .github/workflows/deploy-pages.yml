@@ -35,7 +35,7 @@ jobs:
       - name: Checkout website repository
         uses: actions/checkout@v4
         with:
-          repository: ${{ github.repository_owner }}/kernelfoundry.website
+          repository: isl-org/kernelfoundry.website
           token: ${{ secrets.WEBSITE_REPO_READ_TOKEN }}
           path: website
 

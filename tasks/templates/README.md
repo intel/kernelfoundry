@@ -16,6 +16,6 @@ PyTorch extensions / Triton kernels and `example_custom/` already illustrates th
 closely enough.
 
 See `tasks/README.md` and the
-[task package guide](https://isl-org.github.io/kernelfoundry/docs/guide/task-package.html)
+[task package guide](https://intel.github.io/kernelfoundry/docs/guide/task-package.html)
 for what every task needs (`config.yaml`, `conftest.py`, `task.py`, the
 `[EVOLVE_START]`/`[REFERENCE_START]` markers).

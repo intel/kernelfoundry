@@ -11,21 +11,21 @@ Example tasks and an interface to commonly used benchmarks.
 
 **The task format is documented in the user guide, not here:**
 
-- [Anatomy of a task package](https://isl-org.github.io/kernelfoundry/docs/guide/task-package.html)
+- [Anatomy of a task package](https://intel.github.io/kernelfoundry/docs/guide/task-package.html)
   covers files, the `[EVOLVE_START]` / `[REFERENCE_START]` / `[USER_INSTRUCTIONS_START]` blocks, and
   how to create a task
-- [Writing tests](https://isl-org.github.io/kernelfoundry/docs/guide/writing-tests.html)
+- [Writing tests](https://intel.github.io/kernelfoundry/docs/guide/writing-tests.html)
   covers correctness tests and the benchmark
-- [Config parameters](https://isl-org.github.io/kernelfoundry/docs/guide/config-parameters.html)
+- [Config parameters](https://intel.github.io/kernelfoundry/docs/guide/config-parameters.html)
   documents every `config.yaml` key
-- [Quickstart](https://isl-org.github.io/kernelfoundry/docs/guide/quickstart.html)
+- [Quickstart](https://intel.github.io/kernelfoundry/docs/guide/quickstart.html)
   runs `example_custom/` end to end without an LLM API key
 
 ## KernelBench
 
 ### KernelBench Foundation
 
-The core task collection is based on [KernelBench](https://github.com/KernelBench/KernelBench), a benchmark suite for evaluating GPU kernel generation capabilities. KernelBench provides a comprehensive set of kernel optimization problems with different difficulty levels.
+The core task collection is based on [KernelBench](https://github.com/ScalingIntelligence/KernelBench), a benchmark suite for evaluating GPU kernel generation capabilities. KernelBench provides a comprehensive set of kernel optimization problems with different difficulty levels.
 
 ### SakanaAI Functional Implementation
 

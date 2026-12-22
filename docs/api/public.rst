@@ -102,4 +102,4 @@ MCP server
 The MCP server exposes one tool, ``build_and_test(folder_path)``, which builds and benchmarks a
 task package and returns the outcome as structured data a coding agent can act on. Setup and
 the full return contract are in the
-`MCP server README <https://github.com/isl-org/kernelfoundry/blob/main/kernelfoundry/mcp_server/README.md>`_.
+`MCP server README <https://github.com/intel/kernelfoundry/blob/main/kernelfoundry/mcp_server/README.md>`_.

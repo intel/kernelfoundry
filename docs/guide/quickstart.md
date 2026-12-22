@@ -13,11 +13,11 @@ Try to generate a kernel for KernelBench instead as a quickstart on an NVIDIA GP
 
 - Python 3.10+ (3.12 recommended)
 - A GPU and its toolchain: Intel oneAPI for SYCL, or CUDA for NVIDIA. See the
-  [README](https://github.com/isl-org/kernelfoundry#installation).
+  [README](https://github.com/intel/kernelfoundry#installation).
 - A clone of the repository, for the example task and configs:
 
 ```bash
-git clone https://github.com/isl-org/kernelfoundry.git
+git clone https://github.com/intel/kernelfoundry.git
 cd kernelfoundry
 pip install -e .
 ```
@@ -38,7 +38,7 @@ known torch/MSVC and separate-venv caveats.
 ## 1. Look at the task
 
 The example lives in
-[`tasks/example_custom/`](https://github.com/isl-org/kernelfoundry/tree/main/tasks/example_custom),
+[`tasks/example_custom/`](https://github.com/intel/kernelfoundry/tree/main/tasks/example_custom),
 a SYCL matrix multiplication:
 
 ```

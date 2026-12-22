@@ -21,17 +21,17 @@ point.
 - **An MCP-capable coding agent**. The server speaks stdio and needs no editor, so Claude Code,
   Codex CLI, Cursor, GitHub Copilot in VS Code and any other MCP client all work.
 - **A GPU and its toolchain**. See the
-  [README](https://github.com/isl-org/kernelfoundry#requirements).
+  [README](https://github.com/intel/kernelfoundry#requirements).
 
 Register the server with your agent. `python -m kernelfoundry.mcp_server create_config` generates
 a client config interactively, and the
-[MCP server reference](https://github.com/isl-org/kernelfoundry/blob/main/kernelfoundry/mcp_server/README.md)
+[MCP server reference](https://github.com/intel/kernelfoundry/blob/main/kernelfoundry/mcp_server/README.md)
 gives the literal form each client expects — they differ, and a config copied from the wrong one
 registers nothing. It also covers the choice between running locally and submitting to a server.
 
 :::{tip}
 Point your agent at
-[`agent-workflow.md`](https://github.com/isl-org/kernelfoundry/blob/main/kernelfoundry/mcp_server/agent-workflow.md)
+[`agent-workflow.md`](https://github.com/intel/kernelfoundry/blob/main/kernelfoundry/mcp_server/agent-workflow.md)
 as well. It is the workflow contract the agent follows: the constraints, the checkpoints and the
 definition of done. It ships inside the installed package, next to the server module, so an agent
 can read it without network access.

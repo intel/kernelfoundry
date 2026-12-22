@@ -1,6 +1,6 @@
 # KernelFoundry MCP Server
 
-A [FastMCP](https://github.com/jlowin/fastmcp) server that exposes tools to build and optimize
+A [FastMCP](https://github.com/PrefectHQ/fastmcp) server that exposes tools to build and optimize
 kernels (`build_and_test`, `submit_task`) and to search the shared database of previously
 generated kernels (`search_kernels_in_db`, `get_kernel_from_db`). The coding agent assembles the task package
 from the kernel you point it at, so this is a setup guide rather than something you feed by hand.
@@ -24,13 +24,13 @@ This is the reference for setting the server up. See also:
    * Install directly with pip from your package source or repository:
 
      ```bash
-     python -m pip install --verbose 'kernelfoundry[mcp] @ git+https://github.com/isl-org/kernelfoundry.git'
+     python -m pip install --verbose 'kernelfoundry[mcp] @ git+https://github.com/intel/kernelfoundry.git'
      ```
    * Build and install from source:
      1. Clone the repository.
 
         ```bash
-        git clone git@github.com:isl-org/kernelfoundry.git
+        git clone git@github.com:intel/kernelfoundry.git
         ```
 
      2. Install this repo as a package. From the root of the repo run:

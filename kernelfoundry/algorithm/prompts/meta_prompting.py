@@ -29,7 +29,7 @@ evolve as complete programs rather than as modular genes.
 - All public methods acquire locks before accessing shared state
 - Database operations are atomic
 
-Inspired by: Science-CodeEvolve (https://github.com/inter-co/science-codeevolve)
+Inspired by: Science-CodeEvolve (https://github.com/inter-science/codeevolve)
 """
 
 from __future__ import annotations
