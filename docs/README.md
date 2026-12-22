@@ -69,9 +69,7 @@ Some useful formats include:
 The published site is assembled by `.github/workflows/deploy-pages.yml`, which builds this
 directory and merges it into the separate website repository under `/docs/`.
 
-Prose belongs in `guide/` as Markdown; the API reference is generated from docstrings. See
-[CONTRIBUTING.md](../CONTRIBUTING.md#documentation) for which content belongs here versus in the
-README.
+Prose belongs in `guide/` as Markdown; the API reference is generated from docstrings.
 
 ## Docstring Format
 

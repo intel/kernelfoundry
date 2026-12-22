@@ -1,6 +1,6 @@
 # KernelFoundry MCP Server
 
-A [FastMCP](https://github.com/jlowin/fastmcp) server that exposes tools to build and optimize
+A [FastMCP](https://github.com/PrefectHQ/fastmcp) server that exposes tools to build and optimize
 kernels (`build_and_test`, `submit_task`) and to search the shared database of previously
 generated kernels (`search_kernels_in_db`, `get_kernel_from_db`). The coding agent assembles the task package
 from the kernel you point it at, so this is a setup guide rather than something you feed by hand.

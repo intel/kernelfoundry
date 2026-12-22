@@ -25,7 +25,7 @@ Example tasks and an interface to commonly used benchmarks.
 
 ### KernelBench Foundation
 
-The core task collection is based on [KernelBench](https://github.com/KernelBench/KernelBench), a benchmark suite for evaluating GPU kernel generation capabilities. KernelBench provides a comprehensive set of kernel optimization problems with different difficulty levels.
+The core task collection is based on [KernelBench](https://github.com/ScalingIntelligence/KernelBench), a benchmark suite for evaluating GPU kernel generation capabilities. KernelBench provides a comprehensive set of kernel optimization problems with different difficulty levels.
 
 ### SakanaAI Functional Implementation
 
