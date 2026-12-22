@@ -2,6 +2,35 @@
 
 <!-- version list -->
 
+## v0.5.1 (2026-12-22)
+
+### Bug Fixes
+
+- Update isl-org/kernelfoundry links to intel/kernelfoundry
+  ([#17](https://github.com/intel/kernelfoundry/pull/17),
+  [`b69d3d3`](https://github.com/intel/kernelfoundry/commit/b69d3d3941020ea4efee43c64f3d6f3886f28ec2))
+
+- Update KernelBench, FastMCP, CodeEvolve links and remove broken CONTRIBUTING link
+  ([#17](https://github.com/intel/kernelfoundry/pull/17),
+  [`b69d3d3`](https://github.com/intel/kernelfoundry/commit/b69d3d3941020ea4efee43c64f3d6f3886f28ec2))
+
+### Chores
+
+- Add CODEOWNERS ([#18](https://github.com/intel/kernelfoundry/pull/18),
+  [`cf4c5cf`](https://github.com/intel/kernelfoundry/commit/cf4c5cf2444a5524054036daa9dae491cca95416))
+
+### Continuous Integration
+
+- Point deploy-pages to isl-org/kernelfoundry.website
+  ([#17](https://github.com/intel/kernelfoundry/pull/17),
+  [`b69d3d3`](https://github.com/intel/kernelfoundry/commit/b69d3d3941020ea4efee43c64f3d6f3886f28ec2))
+
+### Documentation
+
+- Add CONTRIBUTING.md ([#16](https://github.com/intel/kernelfoundry/pull/16),
+  [`14f3fd5`](https://github.com/intel/kernelfoundry/commit/14f3fd53bb30d1b334acbc5ab06b83686315d26d))
+
+
 ## v0.5.0 (2026-10-26)
 
 ### Features
